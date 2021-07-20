@@ -52,8 +52,8 @@ This is the script containing all the functions for the reductions.  You should 
   *	wavelength():  Apply wavelength calibration
   *	flux_calibration():  Applies flux calibration
   *	combine_dat():  Combines spectra
-  *     normalise():  Normalise spectra
-  *     smoothing():  Smooths spectra 
+* normalise():  Normalise spectra
+* smoothing():  Smooths spectra 
 
 #### <ins>spec.py:</ins>
 
