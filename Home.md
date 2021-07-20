@@ -262,6 +262,8 @@ The code will automatically attempt an optimal extraction.  It may not succeed i
 
 The code will always produce a summed 1D spectrum.  For this you can set where to start the sky modelling (skysep).  Skysep sets the number of pixels away from the trace.  You can also set the skywidth in pixels, and the polynomial order to be fitted (skydeg).
 
+```python
+
 ################################
 ## Optimal Extract Parameters ##
 ################################
@@ -322,3 +324,10 @@ display_wave = False
 display_flux_cal = False
 
 ```
+
+#### 2.5 Run spec.py
+
+Once these parameters have been set you can run spec.py and it will extract all the spectra in the directory. 
+
+
+
