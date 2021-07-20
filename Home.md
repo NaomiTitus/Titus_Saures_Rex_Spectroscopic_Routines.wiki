@@ -48,9 +48,9 @@ This is the script containing all the functions for the reductions.  You should 
   *	ap_extract():  Summed extraction, sky subtraction, generates S/N plot
   *	wavelength():  Apply wavelength calibration
   *	flux_calibration():  Applies flux calibration
-  *     combine_dat():  Combines spectra
-  *     normalise():  Normalise spectra
-  *     smoothing():  Smooths spectra 
+*     combine_dat():  Combines spectra
+*     normalise():  Normalise spectra
+*     smoothing():  Smooths spectra 
 
 
 #### <ins>spec.py:</ins>
@@ -67,7 +67,7 @@ This is the script you run:
   * <ins>Reference spectrum</ins> (wavelength and counts columns).  The script assumes angstrom units.  See ref_cuar_gr7_162.dat as example.
   * <ins>Line list</ins> (wavelength and line ID).  The script assumes angstrom units.  See line_list.dat as example.
 
-## Reduction instructions
+# Reduction instructions
 
 ### 1.  Preprocessing
 
