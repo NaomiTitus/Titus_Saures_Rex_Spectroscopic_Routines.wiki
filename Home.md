@@ -76,7 +76,7 @@ If you would like to apply calibration you can:
   * Produce master flat
   * Produce master bias
 
-In spec.py set the following parameters:
+For these tasks set the following in spec.py:
 
 ```python
 from spectroscopic_routines import *
@@ -116,7 +116,7 @@ Trim_ouput_prefix = 't'
 ## Master Bias Parameters ###
 #############################
 
-construct_bias = False
+construct_bias = True
 bias_keyword = 'BIAS'
 bias_files_prefix = 't'
 bias_output = 'Bias.fits'
@@ -125,7 +125,7 @@ bias_output = 'Bias.fits'
 ## Master Flat Parameters ###
 #############################
 
-construct_flat = False
+construct_flat = True
 flat_keyword = 'FLAT' 
 flat_files_prefix = 't'
 flat_exp_time = 4.0
