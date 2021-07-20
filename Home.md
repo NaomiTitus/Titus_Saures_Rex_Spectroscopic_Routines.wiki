@@ -19,6 +19,7 @@ The pipeline uses native Python routines for the following tasks:
    * Wavelength calibration
    * Flux calibration
 
+
 ### 2.  Dependancies (Python 3):
 
   *	Numpy
