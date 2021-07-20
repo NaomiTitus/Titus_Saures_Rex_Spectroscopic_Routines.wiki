@@ -1,4 +1,4 @@
-# Titus-Saures-Rex_Spectroscopic-Routines
+# Titus_Saures_Rex_Spectroscopic_Routines
 This package includes a number of Python routines for spectroscopic reductions for long-slit spectra
 
 ### 1.	Functionality:
@@ -18,7 +18,9 @@ The pipeline uses native Python routines for the following tasks:
        * Optimal extraction
    * Wavelength calibration
    * Flux calibration
-
+   * Smoothing
+   * Combining 1D spectra
+   * Normalise 1D spectra
 
 ### 2.  Dependancies (Python 3):
 
@@ -49,9 +51,24 @@ This is the script containing all the functions for the reductions.  You should 
   *	ap_extract():  Summed extraction, sky subtraction, generates S/N plot
   *	wavelength():  Apply wavelength calibration
   *	flux_calibration():  Applies flux calibration
-  *     combine_dat():  Combines spectra
+  *	combine_dat():  Combines spectra
   *     normalise():  Normalise spectra
   *     smoothing():  Smooths spectra 
+
+#### <ins>spec.py:</ins>
+
+This script defines all the input parameters and imports the functions from Spectroscopic_routines.py.  This script can be setup for a particular setup / instrument.  See example script.
+
+Currently all the scripts and files have to be in the same folder as your spectra.  **This will be changed eventually**
+
+This is the script you run:
+
+***python spec.py***
+
+### 4. Required data files:
+  * <ins>Reference spectrum</ins> (wavelength and counts columns).  The script assumes angstrom units.  See ref_cuar_gr7_162.dat as example.
+  * <ins>Line list</ins> (wavelength and line ID).  The script assumes angstrom units.  See line_list.dat as example.
+
 
 
 #### <ins>spec.py:</ins>
