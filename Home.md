@@ -346,7 +346,13 @@ border_mode = 'mirror'
 ```
 #### 3.2 Trace setup
 
-To extract the spectra you have to identify the initial (y0_trace) and final (y1_trace) pixel value of the trace.
+To extract the spectra you have to identify the initial (y0_trace) and final (yf_trace) pixel value of the trace.  To exclude other traces on the CCD you have to set the tolerance within which the code will search for trace points.  The tolerance is set in number of pixels.  You can also set the trace width (trace_width) in pixels.  If you set **trace_width = None** it will take the FWHM of the trace.  Another parameter to set is the polynomial order for the trace fitting (poly_order).
+
+The trace is determined for a number of projections (nsteps) along the spatial axis.  To each projection, a gaussian will be fitted to determine its centre (left panel).  A polynomial will then be fit to all the gaussian centres to trace the spectrum (right panel):
+
+![Alt text](https://github.com/NaomiTitus/Titus_Saures_Rex_Spectroscopic_Routines/blob/master/example/AT_2021sqg_cfbta2781049_trace_fit.png)
+
+Code snippet from spec.py for trace setup:
 
 ```python
 
@@ -360,8 +366,8 @@ manual_trace = False
 manual_poly_order = 3
 manual_x = [0,500,1175,1976]
 manual_y = [22.1,23.87,26.13,27.42]
-tolerance = 1
-trace_width = 2
+tolerance = 2
+trace_width = None
 poly_order = 4
 fmask = (1,) 
 nsteps = 50
@@ -372,6 +378,10 @@ Saxis = spatial_axis
 display_trace = False
 
 ```
+
+If the spectrum was traced correctly, you will see the spectrum trace highlighted in blue, and the region within which the spectrum will be extracted is within the black lines:
+
+![Alt text](https://github.com/NaomiTitus/Titus_Saures_Rex_Spectroscopic_Routines/blob/master/example/AT_2021sqg_cfbta2781049_trace_fit2D.png)
 
 #### 3.3 Extraction setup
 
