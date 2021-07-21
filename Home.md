@@ -115,7 +115,7 @@ apply_flux_cal = False
 
 Typically telescopes will have a particular format for their output files, and they will all have the same prefix or if you have a spectrum with a particular prefix you will set it here.  The script will only consider files with this prefix.  Any 2D spectrum has a spatial axis, and a dispersion (wavelength axis).  The spatial axis is a result of seeing, while the dispersion axis is the axis along which your spectrum will be dispersed in wavelength space:
 
-![Alt text](https://github.com/NaomiTitus/Titus_Saures_Rex_Spectroscopic_Routines/blob/master/example/trim_sec.png)
+![Alt text](https://github.com/NaomiTitus/Titus_Saures_Rex_Spectroscopic_Routines/blob/master/example/axis.png)
 
 ```python
 
