@@ -99,7 +99,7 @@ If you would like to apply calibration you can:
 
 Remember that you have to define a single set of trimming parameters for all your spectra and calibration images.  Open a spectrum, and identify usable region:
 
-![GitHub Logo](/example/trim_sec.png)
+![Alt text](/example/trim_sec.png?raw=true "Optional Title")
 
 For these tasks set the following in spec.py:
 
