@@ -343,6 +343,8 @@ display_apextract = False
 
 ```
 
+![Alt text](https://github.com/NaomiTitus/Titus_Saures_Rex_Spectroscopic_Routines/blob/master/example/AT_2021sqg_cfbta2781049_reduced_spectrum.png)
+
 **Possible output files:**
 
 - [x] Plot displaying extracted (non-wavelength calibrated) 1D spectrum and SNR spectrum (targetname_filename_Initial_1D_spectrum.png)
@@ -366,7 +368,7 @@ If you have a parameter file you can set **view_arc = False**.  This will automa
 
 It is also important to set the wavelength range (wave_min & wave_max).  If the ARC was fitted successfully it will trace the reference spectrum:
 
-![Alt text](https://github.com/NaomiTitus/Titus_Saures_Rex_Spectroscopic_Routines/blob/master/example/AT_2021sqg_cfbta2781049_traced_arc.png)
+![Alt text](https://github.com/NaomiTitus/Titus_Saures_Rex_Spectroscopic_Routines/blob/master/example/AT_2021sqg_ta2781048_traced_arc.png)
 
 Here is the code snippet from spec.py for the wavelength solution.  The example reference spectrum, line list, and parameter file is in the [example](https://github.com/NaomiTitus/Titus_Saures_Rex_Spectroscopic_Routines/blob/master/example/) directory. 
 
@@ -407,16 +409,19 @@ If you have a spectroscopic standard spectrum within the directory, the script w
 
 To run flux calibration set **apply_flux_cal = True**.  Currently, the flux calibration uses the **summed spectrum**.
 
-
+![Alt text](https://github.com/NaomiTitus/Titus_Saures_Rex_Spectroscopic_Routines/blob/master/example/AT_2021sqg_ta2781048_fluxcal.png)
 
 **Possible output files:**
 
 - [x] Plot displaying flux calibrated 1D spectrum (targetname_filename_fluxcal.png)
 - [x] Ascii file for flux calibrated 1D spectrum (targetname_filename_fluxcal.dat)
+- [x] Plot showing flux calibration response of standard (standardname_fluxcal_response.png)
 
 #### 3.6 Run spec.py
 
 The final lines of spec.py call the routines from spectroscopic_routines.py and apply all the parameters you have set.  Once these parameters have been set you can run spec.py and it will extract all the spectra in the directory. 
+
+Spec.py can/should be adapted to suit your spectra.
 
 
 
