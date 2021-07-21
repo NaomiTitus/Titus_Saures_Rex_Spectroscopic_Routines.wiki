@@ -254,6 +254,13 @@ flat_output = 'Flat.fits'
 
 ```
 
+Expected output files:
+
+-[x] Trimmed fits images with prefix as defined (default prefix: t)
+-[x] Master bias
+-[x] Master Flat
+
+
 ### 3.  Processing
 
 #### 3.1 Calibratio setup
