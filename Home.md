@@ -87,7 +87,39 @@ This is the script you run:
 
 # Reduction instructions
 
-### 1.  Preprocessing
+### 1. Header setup
+
+The pipeline will extract the relevant information from the image headers.  For it to work successfully you need to identify the identifying keywords, i.e the left column in the headers.  The keywords are:
+
+* Grating keyword: Identifies which grating is used
+* Identifying keyword: Identifies the type of exposure (e.g science / flat / arc / bias)
+* Exposure time keyword:  The keyword identifying the exposure time
+* Gain keyword:  This can be either a keyword identifying the gain or a float value for the gain.
+* Readnoise keyword:  This can be either a keyword identifying the readnoise or a float value for the readnoise.
+
+The **science keyword** is the only keyword that is not for the left column in the header.  Instead, it refers to the right column and identifies the science images/spectra.  Hence a spectrum is identified when:
+
+**_Identifying keyword == Science keyword_**
+
+
+For SpUpNIC (SAAO 1.9 m) the header setup in spec.py looks like this:
+
+```python
+
+grating_keyword = 'GRATING'
+
+identifying_keyword = 'EXPTYPE' # identify science / flat / etc
+exp_time_keyword = 'EXPTIME'
+science_keyword = 'SCIENCE'
+object_keyword = 'OBJECT'
+gain_keyword = 'GAINVAL'
+readnoise_keyword = 'NOISEADU'
+
+```
+
+
+
+### 2.  Preprocessing
 
 If you would like to apply calibration you can:
   * Trim
@@ -95,13 +127,15 @@ If you would like to apply calibration you can:
   * Produce master bias
 
 
-#### 1.1 Trimming 
+#### 2.1 Trimming 
 
 Remember that you have to define a single set of trimming parameters for all your spectra and calibration images.  Open a spectrum, and identify usable region:
 
 ![Alt text](https://github.com/NaomiTitus/Titus_Saures_Rex_Spectroscopic_Routines/blob/master/example/trim_sec.png)
 
-For these tasks set the following in spec.py:
+Note that the scale was adjusted to highlight the usable portion of the 2D spectrum.
+
+To trim the images and construct master flat and bias set the following in spec.py:
 
 ```python
 from spectroscopic_routines import *
@@ -117,7 +151,7 @@ grating_keyword = 'GRATING'
 identifying_keyword = 'EXPTYPE' # identify science / flat / etc
 exp_time_keyword = 'EXPTIME'
 science_keyword = 'SCIENCE'
-object_keyword='OBJECT'
+object_keyword = 'OBJECT'
 gain_keyword = 'GAINVAL'
 readnoise_keyword = 'NOISEADU'
 
@@ -162,9 +196,9 @@ flat_output = 'Flat.fits'
 
 ```
 
-### 2.  Processing
+### 3.  Processing
 
-#### 2.1 Calibratio setup
+#### 3.1 Calibratio setup
 
 If you want to apply calibrations (i.e Flat, Bias, and cosmic ray removal) as well as extract the spectra adapt spec.py.
 
@@ -252,7 +286,7 @@ maxiter = 4
 border_mode = 'mirror'
 
 ```
-#### 2.2 Trace setup
+#### 3.2 Trace setup
 
 To extract the spectra you have to identify the initial (y0_trace) and final (y1_trace) pixel value of the trace.
 
@@ -281,7 +315,7 @@ display_trace = False
 
 ```
 
-#### 2.3 Extraction setup
+#### 3.3 Extraction setup
 
 The code will automatically attempt an optimal extraction.  It may not succeed if an adequate sky model could not be constructed.  It usually fails when there are multiple traces on the CCD or if there is an extremely bright trace.
 
@@ -308,7 +342,7 @@ display_apextract = False
 
 ```
 
-#### 2.4 Wavelength solution
+#### 3.4 Wavelength solution
 
 For the wavelength solution, you have to provide the following files:
 * Reference ARC spectrum (reference_spec): has two columns (wavelength & counts)
@@ -350,7 +384,7 @@ display_flux_cal = False
 
 ```
 
-#### 2.5 Run spec.py
+#### 3.5 Run spec.py
 
 Once these parameters have been set you can run spec.py and it will extract all the spectra in the directory. 
 
