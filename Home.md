@@ -87,7 +87,43 @@ This is the script you run:
 
 # Reduction instructions
 
-### 1. Header setup
+### 1. Spec.py & Header setup
+
+#### 1.1 Spec.py setup:
+
+The initial setup of spec.py involves importing the reduction routines from spectroscopic_routines.py, and specifying whether you would like to run the pipeline and apply flux calibration in which case you will have:
+
+```python
+
+from spectroscopic_routines import *
+
+run_pipeline = True
+apply_flux_cal = True
+
+``` 
+
+Alternatively, if you would like to construct master calibration frames you will have:
+
+```python
+
+from spectroscopic_routines import *
+
+run_pipeline = False
+apply_flux_cal = False
+
+``` 
+
+Typically telescopes will have a particular format for their output files, and they will all have the same prefix or if you have a spectrum with a particular prefix you will set it here.  The script will only consider files with this prefix.  Any 2D spectrum has a spatial axis, and a dispersion (wavelength axis).  The spatial axis is a result of seeing, while the dispersion axis is the axis along which your spectrum will be dispersed in wavelength space:
+
+![Alt text](https://github.com/NaomiTitus/Titus_Saures_Rex_Spectroscopic_Routines/blob/master/example/trim_sec.png)
+
+```python
+
+raw_files_prefix = 'a'
+
+``` 
+
+
 
 The pipeline will extract the relevant information from the image headers.  For it to work successfully you need to identify the identifying keywords, i.e the left column in the headers.  The keywords are:
 
