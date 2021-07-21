@@ -94,6 +94,14 @@ If you would like to apply calibration you can:
   * Produce master flat
   * Produce master bias
 
+
+#### 1.1 Trimming 
+
+Remember that you have to define a single set of trimming parameters for all your spectra and calibration images.  Open a spectrum, and identify usable region:
+
+![GitHub Logo](/example/trim_sec.png)
+Format: ![Alt Text](url)
+
 For these tasks set the following in spec.py:
 
 ```python
