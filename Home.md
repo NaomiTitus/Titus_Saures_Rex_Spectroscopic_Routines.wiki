@@ -134,9 +134,8 @@ spatial_axis = 1
 
 Your wavelength axis can be inverted with respect to your CCD pixels i.e:
 
-first pixel = longest wavelength
-
-last pixel = shortest wavelength
+- first pixel = longest wavelength
+- last pixel = shortest wavelength
 
 If this is the case set:
 
