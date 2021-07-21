@@ -409,7 +409,7 @@ If you have a spectroscopic standard spectrum within the directory, the script w
 
 To run flux calibration set **apply_flux_cal = True**.  Currently, the flux calibration uses the **summed spectrum**.
 
-![Alt text](https://github.com/NaomiTitus/Titus_Saures_Rex_Spectroscopic_Routines/blob/master/example/AT_2021sqg_ta2781048_fluxcal.png)
+![Alt text](https://github.com/NaomiTitus/Titus_Saures_Rex_Spectroscopic_Routines/blob/master/example/AT_2021sqg_a2781049_fluxcal.png)
 
 **Possible output files:**
 
@@ -421,7 +421,7 @@ To run flux calibration set **apply_flux_cal = True**.  Currently, the flux cali
 
 The final lines of spec.py call the routines from spectroscopic_routines.py and apply all the parameters you have set.  Once these parameters have been set you can run spec.py and it will extract all the spectra in the directory. 
 
-Spec.py can/should be adapted to suit your spectra.
+Spec.py can/should be adapted to suit your spectra.  Typically you can setup one spec.py file for each grating setup
 
 
 
