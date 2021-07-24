@@ -389,6 +389,9 @@ view_arc = False
 display_wave = False
 
 ```
+
+This portion of the script also applies the wavelength solution to the extracted 1D spectra:
+
 ![Alt text](https://github.com/NaomiTitus/Titus_Saures_Rex_Spectroscopic_Routines/blob/master/example/AT_2021sqg_a2781049_reduced_spectrum.png)
 
 **Possible output files:**
