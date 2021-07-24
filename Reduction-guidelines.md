@@ -343,7 +343,7 @@ display_apextract = False
 
 ```
 
-![Alt text](https://github.com/NaomiTitus/Titus_Saures_Rex_Spectroscopic_Routines/blob/master/example/AT_2021sqg_cfbta2781049_reduced_spectrum.png)
+![Alt text](https://github.com/NaomiTitus/Titus_Saures_Rex_Spectroscopic_Routines/blob/master/example/AT_2021sqg_cfbta2781049_Initial_1D_spectrum.png)
 
 **Possible output files:**
 
