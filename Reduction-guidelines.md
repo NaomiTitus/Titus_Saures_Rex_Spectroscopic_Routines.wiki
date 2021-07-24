@@ -389,6 +389,7 @@ view_arc = False
 display_wave = False
 
 ```
+![Alt text](https://github.com/NaomiTitus/Titus_Saures_Rex_Spectroscopic_Routines/blob/master/example/AT_2021sqg_a2781049_reduced_spectrum.png)
 
 **Possible output files:**
 
