@@ -25,7 +25,7 @@ The pipeline uses native Python routines for the following tasks:
 ### 2.  Dependancies (Python 3):
 
   *	Numpy
-  *     Pandas
+  *	Pandas
   *	os
   *	Astropy
   *	Specutils (See [installation](https://specutils.readthedocs.io/en/latest/))
