@@ -15,7 +15,7 @@ The pipeline uses native Python routines for the following tasks:
    * Extract spectrum:
        * Sky subtraction
        * Sum trace
-       * Optimal extraction
+       * Optimal extraction (Needs to be improved)
    * Wavelength calibration
    * Flux calibration
    * Smoothing
